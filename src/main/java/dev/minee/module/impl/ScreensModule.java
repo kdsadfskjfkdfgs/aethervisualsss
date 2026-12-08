@@ -132,7 +132,7 @@ public final class ScreensModule extends Module {
       if (m != null && m.isEnabled()) {
          Modules.fail(m, e);
       } else {
-         MineeClient.LOGGER.error("[Mykvador] screens", e);
+         MineeClient.LOGGER.error("[Aether] screens", e);
       }
    }
 }

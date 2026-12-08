@@ -49,7 +49,7 @@ public final class Compat {
             return (Boolean)irisShaderPackInUse.invoke(irisInstance.invoke(null));
          } catch (ReflectiveOperationException | RuntimeException e) {
             irisBroken = true;
-            MineeClient.LOGGER.warn("[Mykvador] cannot ask Iris about shader packs", e);
+            MineeClient.LOGGER.warn("[Aether] cannot ask Iris about shader packs", e);
             return false;
          }
       } else {

@@ -72,7 +72,7 @@ public final class NowPlaying {
          } catch (Throwable e) {
             failed = true;
             current = NowPlaying.Track.NONE;
-            MineeClient.LOGGER.warn("[Mykvador] now playing is unavailable: {}", e.toString());
+            MineeClient.LOGGER.warn("[Aether] now playing is unavailable: {}", e.toString());
             executor.shutdown();
          }
       }
@@ -200,7 +200,7 @@ public final class NowPlaying {
             }
          } catch (Throwable e) {
             failed = true;
-            MineeClient.LOGGER.warn("[Mykvador] media keys are unavailable: {}", e.toString());
+            MineeClient.LOGGER.warn("[Aether] media keys are unavailable: {}", e.toString());
          }
       }
    }

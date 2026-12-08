@@ -199,7 +199,7 @@ public final class GuiDraw {
             draw(run, target);
          } catch (RuntimeException e) {
             failed = true;
-            MineeClient.LOGGER.error("[Mykvador] GUI drawing disabled", e);
+            MineeClient.LOGGER.error("[Aether] GUI drawing disabled", e);
          }
       }
    }
@@ -234,7 +234,7 @@ public final class GuiDraw {
                }
 
                int capacity = Math.max(65536, Integer.highestOneBit(size - 1) << 1);
-               buffer = new MappableRingBuffer(() -> "Mykvador GUI vertices " + format, 34, capacity);
+               buffer = new MappableRingBuffer(() -> "Aether GUI vertices " + format, 34, capacity);
                vertexBuffers.put(format, buffer);
             }
 
@@ -317,7 +317,7 @@ public final class GuiDraw {
 
          if (any) {
             GpuBufferSlice transforms = RenderSystem.getDynamicUniforms().writeTransform(GUI_VIEW, WHITE, ZERO, IDENTITY);
-            RenderPass pass = encoder.createRenderPass(() -> "Mykvador GUI", color, OptionalInt.empty());
+            RenderPass pass = encoder.createRenderPass(() -> "Aether GUI", color, OptionalInt.empty());
 
             try {
                RenderSystem.bindDefaultUniforms(pass);

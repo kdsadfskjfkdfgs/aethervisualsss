@@ -73,12 +73,12 @@ public final class ServerProfiles {
                ConfigManager.apply(root.getAsJsonObject());
                Modules.onConfigLoaded();
                ConfigManager.save();
-               MineeClient.LOGGER.info("[Mykvador] restored settings saved before a server profile");
+               MineeClient.LOGGER.info("[Aether] restored settings saved before a server profile");
             }
 
             Files.deleteIfExists(BACKUP);
          } catch (IOException | RuntimeException e) {
-            MineeClient.LOGGER.warn("[Mykvador] cannot restore settings from {}", BACKUP, e);
+            MineeClient.LOGGER.warn("[Aether] cannot restore settings from {}", BACKUP, e);
          }
       }
    }
@@ -144,7 +144,7 @@ public final class ServerProfiles {
                }
             }
          } catch (IOException | RuntimeException e) {
-            MineeClient.LOGGER.warn("[Mykvador] cannot read server profiles", e);
+            MineeClient.LOGGER.warn("[Aether] cannot read server profiles", e);
          }
       }
    }
@@ -167,7 +167,7 @@ public final class ServerProfiles {
             Files.createDirectories(DIR);
             Files.writeString(FILE, new GsonBuilder().setPrettyPrinting().create().toJson(root), StandardCharsets.UTF_8);
          } catch (IOException e) {
-            MineeClient.LOGGER.warn("[Mykvador] cannot save server profiles", e);
+            MineeClient.LOGGER.warn("[Aether] cannot save server profiles", e);
          }
       }
    }
@@ -178,7 +178,7 @@ public final class ServerProfiles {
             Files.createDirectories(DIR);
             Files.writeString(BACKUP, config.toString(), StandardCharsets.UTF_8);
          } catch (IOException e) {
-            MineeClient.LOGGER.warn("[Mykvador] cannot back up settings", e);
+            MineeClient.LOGGER.warn("[Aether] cannot back up settings", e);
          }
       }
    }

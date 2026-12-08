@@ -30,7 +30,7 @@ public final class MusicModule extends HudElement {
    private final ActionSetting playPause;
    private final ActionSetting next;
    private final ActionSetting previous;
-   private static final NowPlaying.Track SAMPLE = new NowPlaying.Track("Mykvador", "Liquid Glass", true, "Spotify");
+   private static final NowPlaying.Track SAMPLE = new NowPlaying.Track("Aether", "Liquid Glass", true, "Spotify");
 
    public MusicModule() {
       super("music", false, Anchor.TOP_LEFT, 6.0F, 40.0F);

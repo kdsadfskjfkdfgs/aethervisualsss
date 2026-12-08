@@ -99,7 +99,7 @@ public final class GlowEngine {
       RenderTarget main = Minecraft.getInstance().getMainRenderTarget();
       TextureTarget result = target;
       if (result == null) {
-         result = new TextureTarget("Mykvador " + label, main.width, main.height, true);
+         result = new TextureTarget("Aether " + label, main.width, main.height, true);
       } else if (result.width != main.width || result.height != main.height) {
          result.resize(main.width, main.height);
       }
@@ -200,6 +200,6 @@ public final class GlowEngine {
 
    private static void fail(RuntimeException e) {
       broken = true;
-      MineeClient.LOGGER.error("[Mykvador] glow engine disabled", e);
+      MineeClient.LOGGER.error("[Aether] glow engine disabled", e);
    }
 }

@@ -70,7 +70,7 @@ public final class BitmapText {
          return true;
       } catch (Exception e) {
          this.broken = true;
-         MineeClient.LOGGER.error("[Mykvador] bitmap text '{}' failed", this.fontFile, e);
+         MineeClient.LOGGER.error("[Aether] bitmap text '{}' failed", this.fontFile, e);
          return false;
       }
    }

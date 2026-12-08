@@ -104,7 +104,7 @@ public final class MenuBackground {
 
          return ImageFiles.toNative(pixels);
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] cannot read menu background {}", file, e);
+         MineeClient.LOGGER.warn("[Aether] cannot read menu background {}", file, e);
          return null;
       }
    }

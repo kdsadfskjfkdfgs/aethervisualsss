@@ -1,0 +1,24 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "srcalpha",
+    "dstrgb": "1-srcalpha"
+  },
+  "vertex": "aether:core/aether_common",
+  "fragment": "aether:core/aether_blur",
+  "attributes": [
+    "Position",
+    "Color",
+    "UV0"
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+    { "name": "ScreenSize", "type": "float", "count": 2, "values": [0.0, 0.0] },
+    { "name": "BlurDir", "type": "float", "count": 2, "values": [0.0, 0.0] },
+    { "name": "BlurRadius", "type": "float", "count": 1, "values": [0.0] }
+  ],
+  "samplers": [
+    { "name": "InputSampler" }
+  ]
+}

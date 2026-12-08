@@ -193,7 +193,7 @@ public final class SoundLibrary {
             try {
                return this.source.open();
             } catch (IOException e) {
-               MineeClient.LOGGER.warn("[Mykvador] cannot play sound: {}", e.getMessage());
+               MineeClient.LOGGER.warn("[Aether] cannot play sound: {}", e.getMessage());
                return new SoundLibrary.PcmStream(BufferUtils.createByteBuffer(0), SoundLibrary.MONO_16);
             }
          }, Util.backgroundExecutor());

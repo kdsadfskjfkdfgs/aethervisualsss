@@ -41,7 +41,7 @@ public final class UpdateChecker {
                if (list.statusCode() != 200 || signature.statusCode() != 200) {
                   return null;
                } else if (!signedByAuthor(list.body(), signature.body())) {
-                  MineeClient.LOGGER.warn("[Mykvador] update list signature is invalid: ignored");
+                  MineeClient.LOGGER.warn("[Aether] update list signature is invalid: ignored");
                   return null;
                } else {
                   return new String(list.body(), StandardCharsets.UTF_8);
@@ -49,7 +49,7 @@ public final class UpdateChecker {
             })
             .thenAccept(UpdateChecker::accept)
             .exceptionally(error -> {
-               MineeClient.LOGGER.info("[Mykvador] update check skipped: {}", error.getMessage());
+               MineeClient.LOGGER.info("[Aether] update check skipped: {}", error.getMessage());
                return null;
             });
       }

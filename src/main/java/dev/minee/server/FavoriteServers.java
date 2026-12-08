@@ -66,7 +66,7 @@ public final class FavoriteServers {
             }
          }
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] cannot read favorite servers", e);
+         MineeClient.LOGGER.warn("[Aether] cannot read favorite servers", e);
       }
 
       return favorites;
@@ -83,7 +83,7 @@ public final class FavoriteServers {
             Files.createDirectories(FILE.getParent());
             Files.writeString(FILE, root.toString(), StandardCharsets.UTF_8);
          } catch (IOException e) {
-            MineeClient.LOGGER.warn("[Mykvador] cannot save favorite servers", e);
+            MineeClient.LOGGER.warn("[Aether] cannot save favorite servers", e);
          }
       }
    }

@@ -107,7 +107,7 @@ public final class PauseDesign {
             }
 
             Minecraft mc = Minecraft.getInstance();
-            Button minee = Button.builder(Component.literal("Mykvador"), button -> mc.setScreen(new MenuScreen(screen))).build();
+            Button minee = Button.builder(Component.literal("Aether"), button -> mc.setScreen(new MenuScreen(screen))).build();
             Button hud = Button.builder(
                   Component.translatable("minee.screens.hud_editor"), button -> mc.setScreen(new HudEditorScreen(() -> screen))
                )

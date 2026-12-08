@@ -24,7 +24,7 @@ public final class MineeMenuButton extends AbstractWidget {
    private final Spring hover = new Spring(0.0, 0.2, 0.8);
 
    public MineeMenuButton(Screen owner, int x, int y, int width, int height) {
-      super(x, y, width, height, Component.literal("Mykvador"));
+      super(x, y, width, height, Component.literal("Aether"));
       this.owner = owner;
    }
 
@@ -43,7 +43,7 @@ public final class MineeMenuButton extends AbstractWidget {
       if (bold != null && icons != null) {
          int label = glass.label;
          float size = height * 0.36F;
-         float textW = bold.width("MYKVADOR", size, 0.8F);
+         float textW = bold.width("Aether", size, 0.8F);
          float iconSize = height * 0.5F;
          float contentW = iconSize + 4.0F + textW;
          float left = this.getX() + (this.getWidth() - contentW) / 2.0F;
@@ -55,7 +55,7 @@ public final class MineeMenuButton extends AbstractWidget {
             iconSize,
             ColorUtil.lerp(label, Theme.accent(), 0.4F + 0.6F * Math.min(1.0F, h))
          );
-         bold.draw(g, "MYKVADOR", left + iconSize + 4.0F, this.getY() + this.getHeight() / 2.0F - size * 0.62F, size, 0.8F, label);
+         bold.draw(g, "Aether", left + iconSize + 4.0F, this.getY() + this.getHeight() / 2.0F - size * 0.62F, size, 0.8F, label);
       }
    }
 

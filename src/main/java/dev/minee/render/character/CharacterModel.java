@@ -139,7 +139,7 @@ public final class CharacterModel {
 
          return new CharacterModel(idPrefix + id, NativeImage.read(NativeImage.Format.RGBA, in), copy);
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.error("[Mykvador] custom character {} failed to load", png, e);
+         MineeClient.LOGGER.error("[Aether] custom character {} failed to load", png, e);
          return null;
       }
    }
@@ -160,7 +160,7 @@ public final class CharacterModel {
          JsonElement root = JsonParser.parseReader(reader);
          return root.isJsonObject() ? root.getAsJsonObject() : new JsonObject();
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] cannot read rig {}", rigFile, e);
+         MineeClient.LOGGER.warn("[Aether] cannot read rig {}", rigFile, e);
          return new JsonObject();
       }
    }

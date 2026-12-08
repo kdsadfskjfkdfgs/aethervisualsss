@@ -87,7 +87,7 @@ vec4 sampleRGSS(sampler2D source, vec2 uv, vec2 pixelSize) {
 
 void main() {
     vec4 color = (UseRgss == 1 ? sampleRGSS(Sampler0, texCoord0, 1.0f / TextureSize) : sampleNearest(Sampler0, texCoord0, 1.0f / TextureSize)) * vertexColor;
-    // Mykvador: проявление мира. Игра передаёт ChunkVisibility от 0 до 1 — кусок проступает из тумана.
+    // Aether: проявление мира. Игра передаёт ChunkVisibility от 0 до 1 — кусок проступает из тумана.
     // Мод кодирует в это же число свой вид проявления: 2..3 — из сумрака, 4..5 — со вспышкой, 6..7 — прозрачность.
     if (ChunkVisibility < 1.5) {
         color = mix(FogColor * vec4(1, 1, 1, color.a), color, min(ChunkVisibility, 1.0));

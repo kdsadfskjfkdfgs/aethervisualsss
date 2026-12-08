@@ -101,7 +101,7 @@ public final class CharacterRigEditor extends Screen {
             this.texture = new MineeTexture("rig editor", ImageFiles.toNative(this.pixels)).filter(true, false);
             this.minecraft.getTextureManager().register(TEXTURE, this.texture);
          } catch (IOException | RuntimeException e) {
-            MineeClient.LOGGER.error("[Mykvador] rig editor cannot read {}", this.png, e);
+            MineeClient.LOGGER.error("[Aether] rig editor cannot read {}", this.png, e);
             this.broken = true;
             return;
          }
@@ -254,7 +254,7 @@ public final class CharacterRigEditor extends Screen {
          MenuCharacter.reloadCustom();
          Notifications.show(Notifications.Kind.SUCCESS, I18n.get("minee.rig.saved", new Object[0]), file.getFileName().toString());
       } catch (IOException e) {
-         MineeClient.LOGGER.error("[Mykvador] cannot save rig {}", file, e);
+         MineeClient.LOGGER.error("[Aether] cannot save rig {}", file, e);
          Notifications.show(Notifications.Kind.ERROR, I18n.get("minee.rig.save_failed", new Object[0]), file.getFileName().toString());
       }
    }

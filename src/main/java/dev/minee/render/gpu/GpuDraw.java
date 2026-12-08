@@ -91,7 +91,7 @@ public final class GpuDraw {
          RenderPass pass = RenderSystem.getDevice()
             .createCommandEncoder()
             .createRenderPass(
-               () -> "Mykvador " + shader.name(), color, OptionalInt.empty(), depth == MineeShader.Depth.NONE ? null : depthView, OptionalDouble.empty()
+               () -> "Aether " + shader.name(), color, OptionalInt.empty(), depth == MineeShader.Depth.NONE ? null : depthView, OptionalDouble.empty()
             );
 
          try {
@@ -135,7 +135,7 @@ public final class GpuDraw {
          GpuBuffer indices = sequential.getBuffer(6);
          RenderPass pass = RenderSystem.getDevice()
             .createCommandEncoder()
-            .createRenderPass(() -> "Mykvador " + shader.name(), target, clear ? OptionalInt.of(0) : OptionalInt.empty());
+            .createRenderPass(() -> "Aether " + shader.name(), target, clear ? OptionalInt.of(0) : OptionalInt.empty());
 
          try {
             pass.setPipeline(shader.pipeline(blend));
@@ -182,7 +182,7 @@ public final class GpuDraw {
             }
 
             data.flip();
-            screenQuad = RenderSystem.getDevice().createBuffer(() -> "Mykvador screen quad", 32, data);
+            screenQuad = RenderSystem.getDevice().createBuffer(() -> "Aether screen quad", 32, data);
          } catch (Throwable var5) {
             if (stack != null) {
                try {

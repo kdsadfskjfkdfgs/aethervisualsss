@@ -135,7 +135,7 @@ public final class Fonts {
       try {
          return new SdfFont(future.join());
       } catch (RuntimeException e) {
-         MineeClient.LOGGER.error("[Mykvador] font {} failed", name, e);
+         MineeClient.LOGGER.error("[Aether] font {} failed", name, e);
          return null;
       }
    }
@@ -150,7 +150,7 @@ public final class Fonts {
          }
 
          SdfFont.Prepared prepared = new SdfFont.Prepared(file, in.readAllBytes(), codepoints, glyphSize);
-         MineeClient.LOGGER.info("[Mykvador] font '{}' prepared in {} ms", file, (System.nanoTime() - start) / 1000000L);
+         MineeClient.LOGGER.info("[Aether] font '{}' prepared in {} ms", file, (System.nanoTime() - start) / 1000000L);
          return prepared;
       } catch (IOException e) {
          throw new UncheckedIOException(e);
@@ -162,7 +162,7 @@ public final class Fonts {
 
       try {
          SdfFont.Prepared prepared = new SdfFont.Prepared(name, Files.readAllBytes(file), SdfFont.defaultCharset(), 48);
-         MineeClient.LOGGER.info("[Mykvador] custom font '{}' prepared in {} ms", file.getFileName(), (System.nanoTime() - start) / 1000000L);
+         MineeClient.LOGGER.info("[Aether] custom font '{}' prepared in {} ms", file.getFileName(), (System.nanoTime() - start) / 1000000L);
          return prepared;
       } catch (IOException e) {
          throw new UncheckedIOException(e);

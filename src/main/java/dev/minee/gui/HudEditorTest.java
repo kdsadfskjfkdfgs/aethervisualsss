@@ -15,7 +15,7 @@ final class HudEditorTest {
 
    HudEditorTest(HudEditorScreen screen) {
       this.screen = screen;
-      MineeClient.LOGGER.info("[Mykvador][hudtest] started");
+      MineeClient.LOGGER.info("[Aether][hudtest] started");
    }
 
    void tick() {
@@ -108,14 +108,14 @@ final class HudEditorTest {
                break;
             case 28:
                this.screen.testClick("tool:done");
-               MineeClient.LOGGER.info("[Mykvador][hudtest] finished");
+               MineeClient.LOGGER.info("[Aether][hudtest] finished");
                break;
             default:
                return;
          }
 
          double seconds = (System.nanoTime() - this.measureStart) / 1.0E9;
-         MineeClient.LOGGER.info("[Mykvador][hudtest] step {} done, {} fps", this.step, String.format(Locale.ROOT, "%.0f", this.frames / seconds));
+         MineeClient.LOGGER.info("[Aether][hudtest] step {} done, {} fps", this.step, String.format(Locale.ROOT, "%.0f", this.frames / seconds));
          this.frames = 0;
          this.measureStart = System.nanoTime();
          this.step++;

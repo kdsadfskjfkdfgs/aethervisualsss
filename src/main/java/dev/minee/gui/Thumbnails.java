@@ -28,7 +28,7 @@ public final class Thumbnails {
          MineeTexture texture = new MineeTexture("thumbnail", image).filter(true, false);
          return new Thumbnails.Thumbnail(texture, image.getWidth(), image.getHeight());
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] cannot read picture {}", file, e);
+         MineeClient.LOGGER.warn("[Aether] cannot read picture {}", file, e);
          return BROKEN;
       }
    }

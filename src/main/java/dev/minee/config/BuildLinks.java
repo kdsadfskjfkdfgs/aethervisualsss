@@ -50,7 +50,7 @@ public final class BuildLinks {
             properties.load(in);
          }
       } catch (IOException e) {
-         MineeClient.LOGGER.warn("[Mykvador] cannot read build links", e);
+         MineeClient.LOGGER.warn("[Aether] cannot read build links", e);
       }
 
       UPDATE_URL = clean(properties.getProperty("update_url"));

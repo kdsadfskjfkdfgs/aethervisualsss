@@ -122,7 +122,7 @@ public final class MineeShader {
       try (InputStream in = MineeShader.class.getResourceAsStream("/assets/minee/shaders/" + path)) {
          return in == null ? "" : new String(in.readAllBytes(), StandardCharsets.UTF_8);
       } catch (IOException e) {
-         MineeClient.LOGGER.error("[Mykvador] cannot read shader {}", path, e);
+         MineeClient.LOGGER.error("[Aether] cannot read shader {}", path, e);
          return "";
       }
    }
@@ -245,7 +245,7 @@ public final class MineeShader {
       }
 
       if (this.storage == null) {
-         this.storage = new DynamicUniformStorage("Mykvador " + this.name, this.block.size(), 32);
+         this.storage = new DynamicUniformStorage("Aether " + this.name, this.block.size(), 32);
       }
 
       return this.storage.writeUniform(new MineeShader.Values(snapshot));

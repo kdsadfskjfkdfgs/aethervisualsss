@@ -36,7 +36,7 @@ public final class PostEffects {
             render(mc.getMainRenderTarget(), shader, grading, grade, blurStrength);
          } catch (RuntimeException e) {
             broken = true;
-            MineeClient.LOGGER.error("[Mykvador] post effects disabled", e);
+            MineeClient.LOGGER.error("[Aether] post effects disabled", e);
          }
       } else {
          historyValid = false;

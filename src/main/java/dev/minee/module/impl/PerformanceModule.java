@@ -95,7 +95,7 @@ public final class PerformanceModule extends Module {
       String loader = FabricLoader.getInstance().getModContainer("fabricloader").map(mod -> mod.getMetadata().getVersion().getFriendlyString()).orElse("?");
       String text = String.join(
          "\n",
-         "Mykvador " + MineeClient.fullVersion() + " · Minecraft " + SharedConstants.getCurrentVersion().name() + " · Fabric Loader " + loader,
+         "Aether " + MineeClient.fullVersion() + " · Minecraft " + SharedConstants.getCurrentVersion().name() + " · Fabric Loader " + loader,
          "OS: " + System.getProperty("os.name") + " " + System.getProperty("os.version") + " · Java " + System.getProperty("java.version"),
          "GPU: " + RenderSystem.getDevice().getRenderer() + " · " + RenderSystem.getDevice().getVendor(),
          "OpenGL: " + RenderSystem.getDevice().getVersion(),

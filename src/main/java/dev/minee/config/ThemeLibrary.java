@@ -52,7 +52,7 @@ public final class ThemeLibrary {
             .sorted(String.CASE_INSENSITIVE_ORDER)
             .forEach(names::add);
       } catch (IOException e) {
-         MineeClient.LOGGER.error("[Mykvador] cannot list themes", e);
+         MineeClient.LOGGER.error("[Aether] cannot list themes", e);
       }
 
       return names;
@@ -73,7 +73,7 @@ public final class ThemeLibrary {
             Files.createDirectories(DIR);
             Files.writeString(file(name), PRETTY.toJson(current()), StandardCharsets.UTF_8);
          } catch (IOException e) {
-            MineeClient.LOGGER.error("[Mykvador] cannot save theme {}", name, e);
+            MineeClient.LOGGER.error("[Aether] cannot save theme {}", name, e);
          }
       }
    }
@@ -153,7 +153,7 @@ public final class ThemeLibrary {
          apply(root.getAsJsonObject());
          return true;
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] theme code rejected", e);
+         MineeClient.LOGGER.warn("[Aether] theme code rejected", e);
          return false;
       }
    }

@@ -125,7 +125,7 @@ public final class WorldTest {
          if (this.joinedAt < 0L) {
             this.joinedAt = now;
             this.mc.options.pauseOnLostFocus = false;
-            MineeClient.LOGGER.info("[Mykvador][worldtest] joined");
+            MineeClient.LOGGER.info("[Aether][worldtest] joined");
          }
 
          if (this.walkTicks > 0) {
@@ -182,27 +182,27 @@ public final class WorldTest {
                   default -> this.stage11f();
                };
                if (more) {
-                  MineeClient.LOGGER.info("[Mykvador][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
+                  MineeClient.LOGGER.info("[Aether][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
                   this.step++;
                }
             } else if ("newmods".equals(MineeClient.uiTest())) {
                if (this.newModules()) {
-                  MineeClient.LOGGER.info("[Mykvador][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
+                  MineeClient.LOGGER.info("[Aether][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
                   this.step++;
                }
             } else if ("viewmodel".equals(MineeClient.uiTest())) {
                if (this.viewmodel()) {
-                  MineeClient.LOGGER.info("[Mykvador][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
+                  MineeClient.LOGGER.info("[Aether][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
                   this.step++;
                }
             } else if ("wings".equals(MineeClient.uiTest())) {
                if (this.wings()) {
-                  MineeClient.LOGGER.info("[Mykvador][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
+                  MineeClient.LOGGER.info("[Aether][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
                   this.step++;
                }
             } else if ("life".equals(MineeClient.uiTest())) {
                if (this.life()) {
-                  MineeClient.LOGGER.info("[Mykvador][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
+                  MineeClient.LOGGER.info("[Aether][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
                   this.step++;
                }
             } else if (!"visuals".equals(MineeClient.uiTest()) && !"cosmetics".equals(MineeClient.uiTest())) {
@@ -330,16 +330,16 @@ public final class WorldTest {
                      this.mc.options.keyPlayerList.setDown(false);
                      break;
                   case 22:
-                     MineeClient.LOGGER.info("[Mykvador][worldtest] world finished");
+                     MineeClient.LOGGER.info("[Aether][worldtest] world finished");
                      break;
                   default:
                      return;
                }
 
-               MineeClient.LOGGER.info("[Mykvador][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
+               MineeClient.LOGGER.info("[Aether][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
                this.step++;
             } else if ("visuals".equals(MineeClient.uiTest()) ? this.visuals() : this.cosmetics()) {
-               MineeClient.LOGGER.info("[Mykvador][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
+               MineeClient.LOGGER.info("[Aether][worldtest] step {} done, {} fps", this.step, this.mc.getFps());
                this.step++;
             }
          }
@@ -383,7 +383,7 @@ public final class WorldTest {
                enable(id);
             }
 
-            MineeClient.LOGGER.info("[Mykvador][worldtest] visuals on");
+            MineeClient.LOGGER.info("[Aether][worldtest] visuals on");
             break;
          case 2:
             this.attackVillager();
@@ -469,7 +469,7 @@ public final class WorldTest {
             this.checkpoint("trajectory open field");
             break;
          case 24:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] visuals finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] visuals finished");
             break;
          default:
             return false;
@@ -607,7 +607,7 @@ public final class WorldTest {
             this.shotLater("cos_first_person_ground", 20);
             break;
          case 19:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] cosmetics finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] cosmetics finished");
             break;
          default:
             return false;
@@ -672,7 +672,7 @@ public final class WorldTest {
             this.shotLater("wg_energy", 18);
             break;
          case 9:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] wings finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] wings finished");
             break;
          default:
             return false;
@@ -812,7 +812,7 @@ public final class WorldTest {
             this.shotLater("life_nebula", 24);
             break;
          case 22:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] life finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] life finished");
             break;
          default:
             return false;
@@ -863,11 +863,11 @@ public final class WorldTest {
 
    private void shot(String name) {
       Screenshot.grab(this.mc.gameDirectory, "minee_" + name + ".png", this.mc.getMainRenderTarget(), 1, message -> {});
-      MineeClient.LOGGER.info("[Mykvador][worldtest] shot {}", name);
+      MineeClient.LOGGER.info("[Aether][worldtest] shot {}", name);
    }
 
    private void checkpoint(String name) {
-      MineeClient.LOGGER.info("[Mykvador][worldtest] {}", name);
+      MineeClient.LOGGER.info("[Aether][worldtest] {}", name);
       this.shot("chk_" + name.replace(' ', '_'));
    }
 
@@ -919,7 +919,7 @@ public final class WorldTest {
             disable("self_view");
             disable("wings");
             this.command("gamemode creative @p");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -965,7 +965,7 @@ public final class WorldTest {
             this.command("tp @p 0 -60 0 0 0");
             disable("chunk_fade");
             this.mc.options.hideGui = false;
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1007,7 +1007,7 @@ public final class WorldTest {
             this.shotLater("s11_island_music", 18);
             break;
          case 5:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] island music settle");
+            MineeClient.LOGGER.info("[Aether][worldtest] island music settle");
             break;
          case 6:
             if (Modules.island() != null) {
@@ -1019,7 +1019,7 @@ public final class WorldTest {
          case 7:
             NowPlaying.override(null);
             disable("music");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1096,7 +1096,7 @@ public final class WorldTest {
             this.mc.setScreen(null);
             this.command("setblock 0 -60 2 minecraft:air");
             this.command("gamemode creative @p");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1153,7 +1153,7 @@ public final class WorldTest {
             break;
          case 5:
             disable("item_glow");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1187,7 +1187,7 @@ public final class WorldTest {
             break;
          case 5:
             this.command("gamemode creative @p");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1294,7 +1294,7 @@ public final class WorldTest {
                this.mc.setScreen(new InventoryScreen(this.mc.player));
             }
 
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1337,14 +1337,14 @@ public final class WorldTest {
             this.shotLater("s11_look_blood", 34);
             break;
          case 3:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] look settle");
+            MineeClient.LOGGER.info("[Aether][worldtest] look settle");
             break;
          case 4:
             Modules.looks().apply(Look.POLAR, false);
             this.shotLater("s11_look_polar", 34);
             break;
          case 5:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] look settle");
+            MineeClient.LOGGER.info("[Aether][worldtest] look settle");
             break;
          case 6:
             this.command("time set 6000");
@@ -1352,7 +1352,7 @@ public final class WorldTest {
             this.shotLater("s11_look_sakura", 34);
             break;
          case 7:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] look settle");
+            MineeClient.LOGGER.info("[Aether][worldtest] look settle");
             break;
          case 8:
             this.command("time set 13000");
@@ -1383,7 +1383,7 @@ public final class WorldTest {
          case 13:
             disable("aspect_ratio");
             disable("block_info");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1463,7 +1463,7 @@ public final class WorldTest {
       } else if (this.step == poses.length + 3) {
          this.mc.setScreen(null);
          this.command("gamemode creative @p");
-         MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+         MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
          return true;
       } else {
          return false;
@@ -1594,7 +1594,7 @@ public final class WorldTest {
          case 14:
             choose("hand", "preset", "NORMAL");
             disable("hand");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1687,7 +1687,7 @@ public final class WorldTest {
             this.shotLater("s11_echo_ghost", 26);
             break;
          case 9:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] echo settle");
+            MineeClient.LOGGER.info("[Aether][worldtest] echo settle");
             break;
          case 10:
             setChoice("afterimage", "style", "HOLOGRAM");
@@ -1698,7 +1698,7 @@ public final class WorldTest {
             this.shotLater("s11_echo_hologram", 26);
             break;
          case 11:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] echo settle");
+            MineeClient.LOGGER.info("[Aether][worldtest] echo settle");
             break;
          case 12:
             setChoice("afterimage", "style", "STATUE");
@@ -1708,14 +1708,14 @@ public final class WorldTest {
             this.shotLater("s11_echo_statue", 26);
             break;
          case 13:
-            MineeClient.LOGGER.info("[Mykvador][worldtest] echo settle");
+            MineeClient.LOGGER.info("[Aether][worldtest] echo settle");
             break;
          case 14:
             this.mc.options.setCameraType(CameraType.FIRST_PERSON);
             this.mc.options.hideGui = false;
             disable("afterimage");
             disable("sky");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1845,7 +1845,7 @@ public final class WorldTest {
             this.mc.options.setCameraType(CameraType.FIRST_PERSON);
             this.mc.options.hideGui = false;
             disable("wings");
-            MineeClient.LOGGER.info("[Mykvador][worldtest] stage11 finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] stage11 finished");
             break;
          default:
             return false;
@@ -1874,7 +1874,7 @@ public final class WorldTest {
             this.command("give @p minecraft:ender_pearl 16");
             this.mc.options.hideGui = false;
             this.mc.options.setCameraType(CameraType.FIRST_PERSON);
-            NowPlaying.override(new NowPlaying.Track("Mykvador", "Ночной город · Liquid Glass", true, "Spotify"));
+            NowPlaying.override(new NowPlaying.Track("Aether", "Ночной город · Liquid Glass", true, "Spotify"));
 
             for (String id : new String[]{"hats", "wings", "aura", "trail", "jump_circles", "pet", "hand", "kill_effects"}) {
                disable(id);
@@ -1951,7 +1951,7 @@ public final class WorldTest {
          case 13:
             this.mc.setScreen(null);
             NowPlaying.override(null);
-            MineeClient.LOGGER.info("[Mykvador][worldtest] newmods finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] newmods finished");
             break;
          default:
             return false;
@@ -2044,7 +2044,7 @@ public final class WorldTest {
             break;
          case 13:
             this.mc.setScreen(null);
-            MineeClient.LOGGER.info("[Mykvador][worldtest] viewmodel finished");
+            MineeClient.LOGGER.info("[Aether][worldtest] viewmodel finished");
             break;
          default:
             return false;
@@ -2073,7 +2073,7 @@ public final class WorldTest {
          }
       }
 
-      MineeClient.LOGGER.warn("[Mykvador][worldtest] villager not found");
+      MineeClient.LOGGER.warn("[Aether][worldtest] villager not found");
    }
 
    private static void disable(String id) {
@@ -2131,7 +2131,7 @@ public final class WorldTest {
       if (this.mc.screen instanceof HudEditorScreen screen) {
          action.accept(screen);
       } else {
-         MineeClient.LOGGER.warn("[Mykvador][worldtest] editor is not open");
+         MineeClient.LOGGER.warn("[Aether][worldtest] editor is not open");
       }
    }
 

@@ -560,7 +560,7 @@ public final class Modules {
    }
 
    public static void fail(Module module, RuntimeException e) {
-      MineeClient.LOGGER.error("[Mykvador] module {} crashed and was disabled", module.id(), e);
+      MineeClient.LOGGER.error("[Aether] module {} crashed and was disabled", module.id(), e);
       module.setEnabled(false);
       Notifications.show(Notifications.Kind.ERROR, module.name(), I18n.get("minee.notify.error", new Object[0]));
    }

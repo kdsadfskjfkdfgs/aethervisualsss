@@ -11,6 +11,6 @@ import org.spongepowered.asm.mixin.injection.At;
 public abstract class MinecraftTitleMixin {
    @ModifyReturnValue(method = "createTitle", at = @At("RETURN"))
    private String minee$testTitle(String title) {
-      return MineeClient.uiTest() == null ? title : title + " — АВТОТЕСТ Mykvador, не трогать";
+      return MineeClient.uiTest() == null ? title : title + " — АВТОТЕСТ Aether, не трогать";
    }
 }

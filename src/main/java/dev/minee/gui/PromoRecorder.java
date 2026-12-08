@@ -40,7 +40,7 @@ import net.minecraft.world.entity.LivingEntity;
 
 public final class PromoRecorder {
    private static final Path FOLDER = Path.of(
-      System.getProperty("java.io.tmpdir"), "mykvador-promo", new SimpleDateFormat("yyyyMMdd-HHmmss").format(new Date())
+      System.getProperty("java.io.tmpdir"), "Aether-promo", new SimpleDateFormat("yyyyMMdd-HHmmss").format(new Date())
    );
    private static final double FPS = 24.0;
    private static final int QUEUE_LIMIT = 24;
@@ -49,7 +49,7 @@ public final class PromoRecorder {
    private static boolean entering;
    private final Minecraft mc = Minecraft.getInstance();
    private final ExecutorService writers = Executors.newFixedThreadPool(3, run -> {
-      Thread thread = new Thread(run, "Mykvador Promo Writer");
+      Thread thread = new Thread(run, "Aether Promo Writer");
       thread.setDaemon(true);
       return thread;
    });
@@ -106,7 +106,7 @@ public final class PromoRecorder {
             }
 
             this.prepare();
-            MineeClient.LOGGER.info("[Mykvador][promo] recording to {}", FOLDER);
+            MineeClient.LOGGER.info("[Aether][promo] recording to {}", FOLDER);
          }
 
          if (this.mc.screen instanceof PauseScreen) {
@@ -132,14 +132,14 @@ public final class PromoRecorder {
                try {
                   this.enterScene(this.scene, player);
                } catch (RuntimeException e) {
-                  MineeClient.LOGGER.error("[Mykvador][promo] scene {} failed", this.scene, e);
+                  MineeClient.LOGGER.error("[Aether][promo] scene {} failed", this.scene, e);
                }
             }
 
             try {
                this.live(this.scene, time, player);
             } catch (RuntimeException e) {
-               MineeClient.LOGGER.error("[Mykvador][promo] scene {} tick failed", this.scene, e);
+               MineeClient.LOGGER.error("[Aether][promo] scene {} tick failed", this.scene, e);
             }
 
             if (time > TOTAL && !this.done) {
@@ -243,7 +243,7 @@ public final class PromoRecorder {
             this.apply(Look.SIGNATURE);
             this.mc.options.setCameraType(CameraType.THIRD_PERSON_BACK);
             if (Modules.island() != null) {
-               Modules.island().moment(58494, Theme.accent(), "Mykvador", "визуал для FunTime", 4.0F);
+               Modules.island().moment(58494, Theme.accent(), "Aether", "визуал для FunTime", 4.0F);
             }
       }
    }
@@ -365,14 +365,14 @@ public final class PromoRecorder {
                               owned.close();
                            }
                         } catch (Exception e) {
-                           MineeClient.LOGGER.error("[Mykvador][promo] cannot write {}", name, e);
+                           MineeClient.LOGGER.error("[Aether][promo] cannot write {}", name, e);
                         } finally {
                            this.pending.decrementAndGet();
                         }
                      }));
                   } catch (RuntimeException e) {
                      this.pending.decrementAndGet();
-                     MineeClient.LOGGER.error("[Mykvador][promo] cannot grab frame", e);
+                     MineeClient.LOGGER.error("[Aether][promo] cannot grab frame", e);
                   }
                }
             }
@@ -413,12 +413,12 @@ public final class PromoRecorder {
       float seconds = (float)(System.nanoTime() - this.startedAt) / 1.0E9F;
       MineeClient.LOGGER
          .info(
-            "[Mykvador][promo] finished: {} frames in {} s, {} fps, folder {}",
+            "[Aether][promo] finished: {} frames in {} s, {} fps, folder {}",
             new Object[]{this.frames, String.format(Locale.ROOT, "%.1f", seconds), String.format(Locale.ROOT, "%.1f", this.frames / seconds), FOLDER}
          );
 
       for (String line : this.log) {
-         MineeClient.LOGGER.info("[Mykvador][promo] {}", line);
+         MineeClient.LOGGER.info("[Aether][promo] {}", line);
       }
    }
 

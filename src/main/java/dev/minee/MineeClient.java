@@ -223,10 +223,10 @@ public class MineeClient implements ClientModInitializer {
          }
       });
       WorldRenderEvents.END_MAIN.register((EndMain)context -> GlowEngine.endWorld());
-      LOGGER.info("[Mykvador] initialized, version {}, {} modules", version(), Modules.all().size());
+      LOGGER.info("[Aether] initialized, version {}, {} modules", version(), Modules.all().size());
 
       for (String link : BuildLinks.all()) {
-         LOGGER.info("[Mykvador] official: {}", link);
+         LOGGER.info("[Aether] official: {}", link);
       }
    }
 }

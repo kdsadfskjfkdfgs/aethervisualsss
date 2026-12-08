@@ -1,4 +1,4 @@
-Звуки Mykvador — откуда они и на каких условиях
+Звуки Aether — откуда они и на каких условиях
 ============================================
 
 Все звуки в этой папке взяты из наборов Kenney (https://kenney.nl) и выпущены автором под лицензией
@@ -16,7 +16,7 @@ Creative Commons CC0 1.0 — это общественное достояние:
   RPG Audio         — https://kenney.nl/assets/rpg-audio
   UI Audio          — https://kenney.nl/assets/ui-audio
 
-Что откуда (файл в Mykvador <- исходный файл у Kenney):
+Что откуда (файл в Aether <- исходный файл у Kenney):
   hit_soft.ogg      <- impactSoft_medium_000      (Impact Sounds)
   hit_punch.ogg     <- impactPunch_medium_000     (Impact Sounds)
   hit_metal.ogg     <- impactMetal_light_000      (Impact Sounds)

@@ -28,7 +28,7 @@ public final class WatermarkModule extends HudElement {
    private static final float PAD = 8.0F;
    private static final float DOT = 5.0F;
    private final ChoiceSetting<WatermarkModule.Style> style = this.add(new ChoiceSetting<>("style", WatermarkModule.Style.CAPSULE));
-   private final TextSetting text = this.add(new TextSetting("text", "Mykvador", 24));
+   private final TextSetting text = this.add(new TextSetting("text", "Aether", 24));
    private final BoolSetting fps = this.add(new BoolSetting("fps", true));
    private final BoolSetting ping = this.add(new BoolSetting("ping", true));
    private final BoolSetting time = this.add(new BoolSetting("time", true));
@@ -141,7 +141,7 @@ public final class WatermarkModule extends HudElement {
    }
 
    private String title() {
-      return this.text.get().isBlank() ? "Mykvador" : this.text.get();
+      return this.text.get().isBlank() ? "Aether" : this.text.get();
    }
 
    private List<String> infoParts(Minecraft mc) {

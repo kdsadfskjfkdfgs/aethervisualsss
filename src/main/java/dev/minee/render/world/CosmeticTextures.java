@@ -315,7 +315,7 @@ public final class CosmeticTextures {
          capeTimes.put(file, modified);
          return id;
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] cannot read cape {}", file, e);
+         MineeClient.LOGGER.warn("[Aether] cannot read cape {}", file, e);
          return null;
       }
    }

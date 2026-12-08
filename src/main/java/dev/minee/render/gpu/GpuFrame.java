@@ -31,7 +31,7 @@ public final class GpuFrame {
             listener.run();
          }
       } catch (RuntimeException e) {
-         MineeClient.LOGGER.error("[Mykvador] frame end failed", e);
+         MineeClient.LOGGER.error("[Aether] frame end failed", e);
       }
    }
 }

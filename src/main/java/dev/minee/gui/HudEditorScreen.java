@@ -1602,7 +1602,7 @@ public final class HudEditorScreen extends Screen {
       GuiContext.Target target = this.ctx.targetById(id);
       MenuUi.Target setting = target == null ? this.panelUi.find(id) : null;
       if (target == null && setting == null) {
-         MineeClient.LOGGER.warn("[Mykvador][hudtest] target not found: {}", id);
+         MineeClient.LOGGER.warn("[Aether][hudtest] target not found: {}", id);
       } else {
          double x = (target != null ? target.x() + target.w() / 2.0F : setting.x() + setting.w() / 2.0F) * this.uiScale;
          double y = (target != null ? target.y() + target.h() / 2.0F : setting.y() + setting.h() / 2.0F) * this.uiScale;
@@ -1723,7 +1723,7 @@ public final class HudEditorScreen extends Screen {
          }
       }
 
-      MineeClient.LOGGER.warn("[Mykvador][hudtest] element not found: {}", id);
+      MineeClient.LOGGER.warn("[Aether][hudtest] element not found: {}", id);
       return null;
    }
 

@@ -9,11 +9,11 @@ import net.minecraft.client.renderer.texture.DynamicTexture;
 
 public class MineeTexture extends DynamicTexture {
    public MineeTexture(String label, NativeImage image) {
-      super(() -> "Mykvador " + label, image);
+      super(() -> "Aether " + label, image);
    }
 
    public MineeTexture(String label, int width, int height) {
-      super(() -> "Mykvador " + label, width, height, true);
+      super(() -> "Aether " + label, width, height, true);
    }
 
    public MineeTexture filter(boolean linear, boolean repeat) {

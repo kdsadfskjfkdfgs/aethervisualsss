@@ -54,14 +54,14 @@ public final class ColorTarget implements AutoCloseable {
       floatRequested = this.hdr;
 
       try {
-         this.texture = device.createTexture(() -> "Mykvador " + this.label, usage, TextureFormat.RGBA8, this.width, this.height, 1, 1);
+         this.texture = device.createTexture(() -> "Aether " + this.label, usage, TextureFormat.RGBA8, this.width, this.height, 1, 1);
       } finally {
          floatRequested = false;
       }
 
       this.view = device.createTextureView(this.texture);
       if (this.withDepth) {
-         this.depthTexture = device.createTexture(() -> "Mykvador " + this.label + " depth", usage, TextureFormat.DEPTH32, this.width, this.height, 1, 1);
+         this.depthTexture = device.createTexture(() -> "Aether " + this.label + " depth", usage, TextureFormat.DEPTH32, this.width, this.height, 1, 1);
          this.depthView = device.createTextureView(this.depthTexture);
       }
    }

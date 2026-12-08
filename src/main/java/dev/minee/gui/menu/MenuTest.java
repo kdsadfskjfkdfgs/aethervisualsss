@@ -27,7 +27,7 @@ final class MenuTest {
 
    MenuTest(MenuScreen screen) {
       this.screen = screen;
-      MineeClient.LOGGER.info("[Mykvador][uitest] started");
+      MineeClient.LOGGER.info("[Aether][uitest] started");
    }
 
    void tick() {
@@ -46,7 +46,7 @@ final class MenuTest {
             double seconds = (System.nanoTime() - this.measureStart) / 1.0E9;
             MineeClient.LOGGER
                .info(
-                  "[Mykvador][uitest] step {} done, {} fps, menu {} ms/frame",
+                  "[Aether][uitest] step {} done, {} fps, menu {} ms/frame",
                   new Object[]{
                      this.step, Math.round(this.frames / seconds), String.format(Locale.ROOT, "%.2f", this.renderNanos / 1000000.0 / Math.max(1, this.frames))
                   }
@@ -188,21 +188,21 @@ final class MenuTest {
 
                   if (bytes <= 0) {
                      broken++;
-                     MineeClient.LOGGER.error("[Mykvador][uitest] pack sound {} is silent", sound.id());
+                     MineeClient.LOGGER.error("[Aether][uitest] pack sound {} is silent", sound.id());
                   } else {
                      MineeClient.LOGGER
                         .info(
-                           "[Mykvador][uitest] pack sound {} ok: {} Hz, {} ch, {} bytes",
+                           "[Aether][uitest] pack sound {} ok: {} Hz, {} ch, {} bytes",
                            new Object[]{sound.id(), (int)stream.getFormat().getSampleRate(), stream.getFormat().getChannels(), bytes}
                         );
                   }
                } catch (Exception e) {
                   broken++;
-                  MineeClient.LOGGER.error("[Mykvador][uitest] pack sound {} FAILED: {}", sound.id(), e.toString());
+                  MineeClient.LOGGER.error("[Aether][uitest] pack sound {} FAILED: {}", sound.id(), e.toString());
                }
             }
 
-            MineeClient.LOGGER.info("[Mykvador][uitest] pack sounds checked, broken: {}", broken);
+            MineeClient.LOGGER.info("[Aether][uitest] pack sounds checked, broken: {}", broken);
 
             for (BuiltinSounds sound : BuiltinSounds.values()) {
                float[] data = sound.render();
@@ -218,7 +218,7 @@ final class MenuTest {
                }
 
                MineeClient.LOGGER
-                  .info("[Mykvador][uitest] sound {} {} ms peak {} {}", new Object[]{sound.id(), data.length * 1000 / 44100, peak, bad ? "NaN!" : "ok"});
+                  .info("[Aether][uitest] sound {} {} ms peak {} {}", new Object[]{sound.id(), data.length * 1000 / 44100, peak, bad ? "NaN!" : "ok"});
             }
             break;
          case 34:
@@ -234,7 +234,7 @@ final class MenuTest {
          case 37:
             this.screen.testMouseAway();
             this.screen.testKey(256, 0);
-            MineeClient.LOGGER.info("[Mykvador][uitest] finished");
+            MineeClient.LOGGER.info("[Aether][uitest] finished");
             break;
          default:
             return -1L;
@@ -246,7 +246,7 @@ final class MenuTest {
    private static void shot(String name) {
       Minecraft mc = Minecraft.getInstance();
       Screenshot.grab(mc.gameDirectory, "minee_menu_" + name + ".png", mc.getMainRenderTarget(), 1, message -> {});
-      MineeClient.LOGGER.info("[Mykvador][uitest] shot {}", name);
+      MineeClient.LOGGER.info("[Aether][uitest] shot {}", name);
    }
 
    private static void set(String moduleId, String settingId, String value) {

@@ -31,7 +31,7 @@ public final class CrashGuard {
          Files.createDirectories(LOCK.getParent());
          Files.writeString(LOCK, Long.toString(System.currentTimeMillis()), StandardCharsets.UTF_8);
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] crash guard", e);
+         MineeClient.LOGGER.warn("[Aether] crash guard", e);
       }
    }
 
@@ -70,7 +70,7 @@ public final class CrashGuard {
                }
 
                MineeClient.LOGGER
-                  .warn("[Mykvador] previous session crashed inside Mykvador: {} (module: {})", report.get(), culprit == null ? "?" : culprit.id());
+                  .warn("[Aether] previous session crashed inside Aether: {} (module: {})", report.get(), culprit == null ? "?" : culprit.id());
             }
          }
       }

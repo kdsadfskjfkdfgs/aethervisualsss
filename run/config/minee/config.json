@@ -1,0 +1,1391 @@
+{
+  "version": 1,
+  "modules": {
+    "theme": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "palette": "OCEAN",
+        "accent": {
+          "color": "#FF00C7BE",
+          "rainbow": false
+        },
+        "accent2": {
+          "color": "#FF0A84FF",
+          "rainbow": false
+        },
+        "accent3": {
+          "color": "#FF64D2FF",
+          "rainbow": false
+        },
+        "preset": "CLEAR",
+        "blur": 5.0,
+        "blur_spread": 1.6,
+        "tint": {
+          "color": "#1F000000",
+          "rainbow": false
+        },
+        "label": "LIGHT",
+        "refraction": 9.0,
+        "bevel": 10.0,
+        "curve": 2.0,
+        "magnify": 100.0,
+        "dispersion": 45.0,
+        "depth": 5.0,
+        "wobble": 0.0,
+        "wobble_scale": 1.0,
+        "wobble_speed": 1.0,
+        "specular": 60.0,
+        "sharpness": 5.0,
+        "specular_color": {
+          "color": "#FFFFFFFF",
+          "rainbow": false
+        },
+        "rim": 40.0,
+        "rim_width": 1.5,
+        "fresnel": 0.0,
+        "light_angle": 238.0,
+        "light_mouse": false,
+        "saturation": 140.0,
+        "brightness": 0.0,
+        "contrast": 100.0,
+        "grain": 0.0,
+        "corner_style": "ROUND",
+        "corner_smoothness": 2.6,
+        "corner_scale": 120.0,
+        "text_font": "ONEST",
+        "title_font": "UNBOUNDED",
+        "font_file": ""
+      }
+    },
+    "clickgui": {
+      "enabled": true,
+      "key": 344,
+      "settings": {
+        "window_style": "GLASS",
+        "glass_density": 100.0,
+        "window_opacity": 96.0,
+        "menu_scale": 110.0,
+        "menu_animation": "LIQUID",
+        "menu_dim": 0.0,
+        "menu_blur": false,
+        "pause": false,
+        "reduce_motion": false,
+        "window_x": 500.0,
+        "window_y": 500.0,
+        "window_width": 620.0,
+        "window_height": 380.0,
+        "background": "GAME",
+        "background_file": "",
+        "background_blur": 0.0,
+        "background_parallax": true,
+        "background_menus": true,
+        "character": "NONE",
+        "character_file": "",
+        "character_scale": 100.0,
+        "hair_physics": 100.0,
+        "reactions": true,
+        "onboarded": false
+      }
+    },
+    "notifications": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "toggles": true,
+        "duration": 2.2,
+        "updates": true
+      }
+    },
+    "server_warning": {
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    "profiles": {
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    "screens": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "glass_buttons": true,
+        "title": true,
+        "title_player": true,
+        "title_whats_new": true,
+        "title_splash": true,
+        "pause": true,
+        "pause_info": true,
+        "loading": true,
+        "status": true,
+        "server_list": true,
+        "ping_ms": true,
+        "inventory": true,
+        "seen_version": ""
+      }
+    },
+    "sounds": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "pack": "LIQUID",
+        "master": 60.0,
+        "menu": 100.0,
+        "hover": 70.0,
+        "toggles": 100.0,
+        "notifications": 45.0,
+        "character": 100.0
+      }
+    },
+    "performance": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "lite": false,
+        "suggest": true,
+        "threshold": 40.0,
+        "text_batching": false
+      }
+    },
+    "keys": {
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    "item_locks": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "lock_key": 76,
+        "slots": ""
+      }
+    },
+    "container_search": {
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    "hud": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "snap": true,
+        "grid": false,
+        "grid_size": 8.0,
+        "hide_debug": true,
+        "animations": true
+      }
+    },
+    "watermark": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP_LEFT",
+        "x": 6.0,
+        "y": 6.0,
+        "style": "CAPSULE",
+        "text": "Aether",
+        "fps": true,
+        "ping": true,
+        "time": true,
+        "server": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "island": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP",
+        "x": -44.5,
+        "y": 55.0,
+        "idle": "CLOCK_FPS",
+        "notices": true,
+        "music": true,
+        "timer": true,
+        "victories": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "array_list": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "CENTER",
+        "x": 52.0,
+        "y": -41.0,
+        "sort": "WIDTH",
+        "coloring": "GRADIENT",
+        "separate": true,
+        "bar": true,
+        "hud_modules": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 35.0,
+        "shadow": true
+      }
+    },
+    "keybinds": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "LEFT",
+        "x": 26.0,
+        "y": -24.0,
+        "header": true,
+        "only_enabled": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 45.0,
+        "shadow": true
+      }
+    },
+    "target_hud": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "CENTER",
+        "x": -8.0,
+        "y": 0.0,
+        "crosshair": true,
+        "keep": 4.0,
+        "model": true,
+        "items": true,
+        "distance": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 40.0,
+        "shadow": true
+      }
+    },
+    "potions": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "RIGHT",
+        "x": -57.5,
+        "y": 10.0,
+        "layout": "LIST",
+        "hide_vanilla": true,
+        "blink": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 45.0,
+        "shadow": true
+      }
+    },
+    "armor": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "BOTTOM",
+        "x": 118.0,
+        "y": -4.0,
+        "layout": "HORIZONTAL",
+        "percent": true,
+        "hands": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 45.0,
+        "shadow": true
+      }
+    },
+    "inventory": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "BOTTOM_RIGHT",
+        "x": -6.0,
+        "y": -6.0,
+        "slots": true,
+        "hide_empty": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 30.0,
+        "shadow": true
+      }
+    },
+    "coordinates": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP_LEFT",
+        "x": 6.0,
+        "y": 110.0,
+        "direction": true,
+        "biome": true,
+        "nether": true,
+        "decimals": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 45.0,
+        "shadow": true
+      }
+    },
+    "compass": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP",
+        "x": 0.0,
+        "y": 34.0,
+        "width": 190.0,
+        "degrees": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "warnings": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "CENTER",
+        "x": 0.0,
+        "y": -46.0,
+        "armor": true,
+        "armor_percent": 15.0,
+        "tool": true,
+        "tool_percent": 10.0,
+        "effects": true,
+        "effect_seconds": 5.0,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "fps": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP_LEFT",
+        "x": 6.0,
+        "y": 28.0,
+        "show_icon": true,
+        "graph": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "ping": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP_LEFT",
+        "x": 6.0,
+        "y": 48.0,
+        "show_icon": true,
+        "graph": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "speed": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP_LEFT",
+        "x": 6.0,
+        "y": 68.0,
+        "show_icon": true,
+        "graph": true,
+        "vertical": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "cps": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP_LEFT",
+        "x": 6.0,
+        "y": 88.0,
+        "show_icon": true,
+        "graph": true,
+        "right": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "clock": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "BOTTOM_RIGHT",
+        "x": -6.0,
+        "y": -112.0,
+        "show_icon": true,
+        "seconds": false,
+        "twelve_hours": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "stopwatch": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "BOTTOM_RIGHT",
+        "x": -6.0,
+        "y": -92.0,
+        "show_icon": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "session": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "BOTTOM_RIGHT",
+        "x": -6.0,
+        "y": -72.0,
+        "show_icon": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 100.0,
+        "shadow": true
+      }
+    },
+    "music": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP_LEFT",
+        "x": 6.0,
+        "y": 40.0,
+        "style": "CARD",
+        "source": "ANY",
+        "max_width": 150.0,
+        "show_paused": true,
+        "equalizer": true,
+        "scroll": true,
+        "play_pause_key": -1,
+        "next_key": -1,
+        "previous_key": -1,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 45.0,
+        "shadow": true
+      }
+    },
+    "keystrokes": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "BOTTOM_LEFT",
+        "x": 6.0,
+        "y": -40.0,
+        "key_size": 20.0,
+        "gap": 2.0,
+        "mouse": true,
+        "space": true,
+        "cps": true,
+        "arrows": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 45.0,
+        "shadow": true
+      }
+    },
+    "item_counter": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "BOTTOM_RIGHT",
+        "x": -6.0,
+        "y": -60.0,
+        "layout": "HORIZONTAL",
+        "hide_zero": true,
+        "totems": true,
+        "golden_apples": true,
+        "pearls": true,
+        "arrows": false,
+        "experience": false,
+        "fireworks": false,
+        "obsidian": false,
+        "crystals": false,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 45.0,
+        "shadow": true
+      }
+    },
+    "block_info": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "anchor": "TOP",
+        "x": 0.0,
+        "y": 6.0,
+        "tool": true,
+        "background": "GLASS",
+        "background_color": {
+          "color": "#C0141418",
+          "rainbow": false
+        },
+        "roundness": 60.0,
+        "shadow": true
+      }
+    },
+    "glass_hotbar": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "stretch": true,
+        "accent": true
+      }
+    },
+    "glass_tab": {
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    "glass_scoreboard": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "numbers": true
+      }
+    },
+    "glass_bossbar": {
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    "titles": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "pop": 25.0
+      }
+    },
+    "looks": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "last": "SIGNATURE"
+      }
+    },
+    "crosshair": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "CROSS_DOT",
+        "color": {
+          "color": "#FFFFFFFF",
+          "rainbow": false
+        },
+        "outline": true,
+        "length": 4.0,
+        "gap": 2.5,
+        "thickness": 1.0,
+        "dynamic": true,
+        "hit_marker": true,
+        "hit_color": {
+          "color": "#FFFF453A",
+          "rainbow": false
+        }
+      }
+    },
+    "camera": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "hurt_tilt": 0.0,
+        "bobbing": 100.0,
+        "custom_fov": false,
+        "fov": 90.0,
+        "dynamic_fov": 100.0
+      }
+    },
+    "hand": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "main_x": 0.0,
+        "main_y": 0.0,
+        "main_z": 0.0,
+        "main_rot_x": 0.0,
+        "main_rot_y": 0.0,
+        "main_rot_z": 0.0,
+        "main_scale": 100.0,
+        "mirror": true,
+        "off_x": 0.0,
+        "off_y": 0.0,
+        "off_z": 0.0,
+        "off_rot_x": 0.0,
+        "off_rot_y": 0.0,
+        "off_rot_z": 0.0,
+        "off_scale": 100.0,
+        "swing_style": "SMOOTH",
+        "swing_speed": 100.0,
+        "swing_strength": 100.0,
+        "spin": 0.0,
+        "no_equip": false,
+        "low_shield": true
+      }
+    },
+    "self_view": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "arms": false,
+        "cape": true,
+        "while_eating": true
+      }
+    },
+    "bloom": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "strength": 100.0,
+        "halo": 100.0,
+        "spread": 100.0,
+        "saturation": 115.0
+      }
+    },
+    "zoom": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "hold": 67,
+        "power": 4.0,
+        "wheel": true,
+        "smooth": true,
+        "slow_mouse": true
+      }
+    },
+    "aspect_ratio": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "ratio": "R4_3",
+        "custom": 1.33
+      }
+    },
+    "hit_effects": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "STARS",
+        "amount": 14.0,
+        "size": 100.0,
+        "speed": 100.0,
+        "lifetime": 1.1,
+        "gravity": 100.0,
+        "glow": 70.0,
+        "crit_boost": true,
+        "flash": "GLOW",
+        "flash_duration": 0.4,
+        "flash_strength": 80.0,
+        "trigger": "CONFIRMED",
+        "only_players": false,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "block_outline": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "GLASS",
+        "fill": 34.0,
+        "width": 2.5,
+        "glide": 100.0,
+        "pulse": true,
+        "speed": 100.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "trajectories": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "width": 2.0,
+        "landing": true
+      }
+    },
+    "nametags": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "scale": 100.0,
+        "background": {
+          "color": "#55101014",
+          "rainbow": false
+        },
+        "shadow": true,
+        "self": true
+      }
+    },
+    "container_animation": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "POP",
+        "duration": 260.0
+      }
+    },
+    "glass_tooltips": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "accent_line": true
+      }
+    },
+    "chat": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "animation": true,
+        "timestamps": true,
+        "merge": true,
+        "glass": true
+      }
+    },
+    "color_grading": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "saturation": 110.0,
+        "contrast": 104.0,
+        "vibrance": 15.0,
+        "exposure": 100.0,
+        "warmth": 0.0
+      }
+    },
+    "motion_blur": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "strength": 45.0
+      }
+    },
+    "entity_colors": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "hurt": true,
+        "hurt_color": {
+          "color": "#A85AC8FA",
+          "rainbow": false
+        },
+        "glint": true,
+        "glint_color": {
+          "color": "#FF39C5BB",
+          "rainbow": false
+        }
+      }
+    },
+    "film_effects": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "vignette": 45.0,
+        "vignette_size": 60.0,
+        "vignette_color": {
+          "color": "#FF000000",
+          "rainbow": false
+        },
+        "grain": 20.0,
+        "grain_size": 100.0,
+        "letterbox": 0.0,
+        "hide_in_menus": true,
+        "tint": 0.0,
+        "tint_color": {
+          "color": "#FFFF9F0A",
+          "rainbow": false
+        }
+      }
+    },
+    "fullbright": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "strength": 100.0
+      }
+    },
+    "time_weather": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "fix_time": true,
+        "hour": 12.0,
+        "weather": "CLEAR"
+      }
+    },
+    "sky": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "sky_color": false,
+        "sky": {
+          "color": "#FF7AB8FF",
+          "rainbow": false
+        },
+        "cloud_color": false,
+        "clouds": {
+          "color": "#FFFFE6F0",
+          "rainbow": false
+        },
+        "fog_color": false,
+        "fog": {
+          "color": "#FFB8D8FF",
+          "rainbow": false
+        },
+        "strength": 70.0,
+        "fog_distance": 100.0,
+        "darkness": 0.0,
+        "night_glow": 35.0,
+        "aurora": true,
+        "aurora_colors": {
+          "mode": "GRADIENT",
+          "colors": [
+            "#FF8A5CFF",
+            "#FF3CE6C8",
+            "#FF63A1E4"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "aurora_when": "NIGHT",
+        "aurora_intensity": 85.0,
+        "aurora_bands": 4.0,
+        "aurora_height": 100.0,
+        "aurora_speed": 100.0,
+        "rays": true,
+        "rays_intensity": 55.0,
+        "soft_stars": true,
+        "stars_brightness": 130.0,
+        "meteors": true,
+        "hide_sun": false,
+        "hide_moon": false,
+        "hide_clouds": false,
+        "cubes": false,
+        "cubes_count": 16.0,
+        "cubes_size": 100.0,
+        "nebula": false,
+        "nebula_colors": {
+          "mode": "GRADIENT",
+          "colors": [
+            "#FF2A3CFF",
+            "#FFD45CFF",
+            "#FF7F4CFF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "nebula_density": 50.0,
+        "nebula_scale": 100.0,
+        "nebula_when": "NIGHT",
+        "black_hole": false,
+        "black_hole_colors": {
+          "mode": "GRADIENT",
+          "colors": [
+            "#FFFFC04A",
+            "#FFFF4A1E",
+            "#FFFF8534"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "black_hole_size": 100.0,
+        "black_hole_height": 30.0,
+        "black_hole_when": "NIGHT"
+      }
+    },
+    "particles": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "density": 100.0,
+        "block_break": true,
+        "block_crack": true
+      }
+    },
+    "item_physics": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "spin": 100.0
+      }
+    },
+    "ambient_particles": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "style": "SAKURA",
+        "density": 160.0,
+        "size": 100.0,
+        "speed": 100.0,
+        "wind": 30.0,
+        "range": 14.0,
+        "colors": {
+          "mode": "GRADIENT",
+          "colors": [
+            "#FFFFB7C9",
+            "#FFFFE4EC",
+            "#FFFFCEDB"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "waypoints": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "death_point": true,
+        "add_key": 66,
+        "remove_key": -1,
+        "beam": true,
+        "labels": true,
+        "max_distance": 0.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "chunk_fade": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "FOG",
+        "duration": 0.6,
+        "spread": 0.5,
+        "nearby": false
+      }
+    },
+    "hats": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "hat": "CHINA",
+        "size": 100.0,
+        "height": 0.0,
+        "tilt": 0.0,
+        "spin": 40.0,
+        "radius": 100.0,
+        "depth": 100.0,
+        "rim": true,
+        "lines": false,
+        "double_ring": false,
+        "pulse": true,
+        "glow": 70.0,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "wings": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "ANGEL",
+        "size": 100.0,
+        "flap_speed": 100.0,
+        "flap_strength": 100.0,
+        "spread": 65.0,
+        "fold_sneak": true,
+        "air_boost": true,
+        "offset_y": 0.0,
+        "offset_z": 0.0,
+        "glow": 45.0,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "aura": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "RING",
+        "radius": 100.0,
+        "height": 100.0,
+        "count": 8.0,
+        "particle": 100.0,
+        "speed": 100.0,
+        "reverse": false,
+        "glow": 70.0,
+        "first_person": true,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "cape": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "source": "GRADIENT",
+        "image": ""
+      }
+    },
+    "trail": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "RIBBON",
+        "length": 1.2,
+        "width": 100.0,
+        "height": 45.0,
+        "spacing": 25.0,
+        "taper": true,
+        "only_moving": true,
+        "glow": 60.0,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "jump_circles": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "RING",
+        "trigger": "JUMP",
+        "radius": 100.0,
+        "duration": 900.0,
+        "thickness": 100.0,
+        "spin": 90.0,
+        "fill": true,
+        "glow": 80.0,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "pet": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "pet": "KING",
+        "side": "RIGHT",
+        "size": 100.0,
+        "distance": 100.0,
+        "height": 0.0,
+        "bob": 100.0,
+        "follow": 100.0,
+        "first_person": true,
+        "particles": true,
+        "glow": 70.0,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "kill_effects": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "SOULS",
+        "size": 100.0,
+        "duration": 1.8,
+        "only_players": false,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "afterimage": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "style": "GHOST",
+        "lifetime": 1.0,
+        "limit": 8.0,
+        "rise": 100.0,
+        "dust": true,
+        "on_jump": true,
+        "on_land": true,
+        "on_sprint": false,
+        "interval": 0.25,
+        "on_hit": false,
+        "life": 70.0,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "swing_trail": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "length": 0.2,
+        "width": 50.0,
+        "edge": 100.0,
+        "only_weapons": true,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "item_glow": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "strength": 50.0,
+        "pulse": true,
+        "offhand": true,
+        "only_weapons": false,
+        "colors": {
+          "mode": "THEME",
+          "colors": [
+            "#FF64D2FF",
+            "#FFFFFFFF",
+            "#FFB2E9FF"
+          ],
+          "count": 2,
+          "speed": 1.0
+        },
+        "opacity": 100.0
+      }
+    },
+    "hit_sounds": {
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "hit": "hit_pluck",
+        "hit_volume": 80.0,
+        "pitch": 100.0,
+        "pitch_spread": 8.0,
+        "crit": "crit_zap",
+        "crit_volume": 80.0,
+        "kill": "win_steel",
+        "kill_volume": 80.0,
+        "only_players": false
+      }
+    },
+    "event_sounds": {
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "volume": 80.0,
+        "totem": "totem_chime",
+        "low_health": "alarm",
+        "threshold": 3.0,
+        "death": "death_down",
+        "join": "join_confirm",
+        "level_up": "none"
+      }
+    }
+  }
+}

@@ -195,7 +195,7 @@ public enum Look {
       builder.module("theme").color("accent", this.primary).color("accent2", this.secondary).color("accent3", this.tertiary);
       builder.module("bloom").on();
       this.recipe.accept(builder);
-      MineeClient.LOGGER.info("[Mykvador] look {} applied", this.name());
+      MineeClient.LOGGER.info("[Aether] look {} applied", this.name());
    }
 
    public static final class Builder {
@@ -204,7 +204,7 @@ public enum Look {
       public Look.Builder module(String id) {
          this.current = Modules.byId(id);
          if (this.current == null) {
-            MineeClient.LOGGER.warn("[Mykvador] look: no module {}", id);
+            MineeClient.LOGGER.warn("[Aether] look: no module {}", id);
          }
 
          return this;
@@ -244,7 +244,7 @@ public enum Look {
             }
          }
 
-         MineeClient.LOGGER.warn("[Mykvador] look: no setting {}.{}", this.current.id(), id);
+         MineeClient.LOGGER.warn("[Aether] look: no setting {}.{}", this.current.id(), id);
          return null;
       }
 
@@ -257,7 +257,7 @@ public enum Look {
                }
             }
 
-            MineeClient.LOGGER.warn("[Mykvador] look: no option {} in {}.{}", new Object[]{value, this.current.id(), id});
+            MineeClient.LOGGER.warn("[Aether] look: no option {} in {}.{}", new Object[]{value, this.current.id(), id});
          }
 
          return this;

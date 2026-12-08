@@ -81,7 +81,7 @@ public final class DropletLogo {
             this.id = Identifier.fromNamespaceAndPath("minee", "dynamic/droplet_" + this.name);
             Minecraft.getInstance().getTextureManager().register(this.id, this.texture);
          } catch (RuntimeException e) {
-            MineeClient.LOGGER.error("[Mykvador] droplet texture", e);
+            MineeClient.LOGGER.error("[Aether] droplet texture", e);
             this.texture = null;
             return;
          }

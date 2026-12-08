@@ -124,7 +124,7 @@ public final class PlayerPreview {
       }
 
       protected String getTextureLabel() {
-         return "Mykvador player preview";
+         return "Aether player preview";
       }
    }
 

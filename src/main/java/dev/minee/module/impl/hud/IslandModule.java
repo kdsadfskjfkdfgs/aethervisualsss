@@ -28,7 +28,7 @@ public final class IslandModule extends HudElement {
    private static final float SUBTITLE = 6.5F;
    private static final float MAX_TEXT = 190.0F;
    private static final float MAX_TRACK = 118.0F;
-   private static final NowPlaying.Track SAMPLE = new NowPlaying.Track("Mykvador", "Liquid Glass", true, "");
+   private static final NowPlaying.Track SAMPLE = new NowPlaying.Track("Aether", "Liquid Glass", true, "");
    private final ChoiceSetting<IslandModule.Idle> idle = this.add(new ChoiceSetting<>("idle", IslandModule.Idle.CLOCK_FPS));
    private final BoolSetting notices = this.add(new BoolSetting("notices", true));
    private final BoolSetting music = this.add(new BoolSetting("music", true));

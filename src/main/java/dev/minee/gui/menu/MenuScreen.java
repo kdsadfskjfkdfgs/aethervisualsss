@@ -101,7 +101,7 @@ public final class MenuScreen extends Screen {
    private double[] testMouse;
 
    public MenuScreen(Screen parent) {
-      super(Component.literal("Mykvador"));
+      super(Component.literal("Aether"));
       this.parent = parent;
       this.category = lastCategory;
       this.favorites = lastFavorites;
@@ -293,7 +293,7 @@ public final class MenuScreen extends Screen {
       }
 
       this.ui.icon(57525, x + 17.0F, y + 17.0F, 12.0F, p.accentText());
-      this.ui.textCentered(this.ui.display, "Mykvador", x + 28.0F, y + 17.0F, 10.0F, p.text());
+      this.ui.textCentered(this.ui.display, "Aether", x + 28.0F, y + 17.0F, 10.0F, p.text());
       float versionW = this.ui.regular.width(VERSION, 5.6F);
       this.ui.textCentered(this.ui.regular, VERSION, x + w - 10.0F - versionW, y + 17.5F, 5.6F, p.textFaint());
       this.searchField(x + 8.0F, y + 32.0F, w - 16.0F, 20.0F);
@@ -1486,7 +1486,7 @@ public final class MenuScreen extends Screen {
    private double[] center(String id, float fx, float fy) {
       MenuUi.Target target = this.ui.find(id);
       if (target == null) {
-         MineeClient.LOGGER.warn("[Mykvador][menutest] target not found: {}", id);
+         MineeClient.LOGGER.warn("[Aether][menutest] target not found: {}", id);
          return null;
       } else {
          return new double[]{(target.x() + target.w() * fx) * this.scale, (target.y() + target.h() * fy) * this.scale};

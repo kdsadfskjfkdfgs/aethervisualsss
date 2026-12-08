@@ -62,7 +62,7 @@ public final class ScreensTest {
             if (now >= stepAt) {
                long next = run(mc, step);
                if (next >= 0L) {
-                  MineeClient.LOGGER.info("[Mykvador][screenstest] step {} done", step);
+                  MineeClient.LOGGER.info("[Aether][screenstest] step {} done", step);
                   step++;
                   stepAt = now + next;
                }
@@ -125,7 +125,7 @@ public final class ScreensTest {
                      screen,
                      Component.translatable("manageServer.add.title"),
                      accepted -> mc.setScreen(screen),
-                     new ServerData("Mykvador", "", ServerData.Type.OTHER)
+                     new ServerData("Aether", "", ServerData.Type.OTHER)
                   )
                );
             }
@@ -235,7 +235,7 @@ public final class ScreensTest {
             return 1200L;
          case 24:
             shot(mc, "options_lite");
-            MineeClient.LOGGER.info("[Mykvador][screenstest] finished");
+            MineeClient.LOGGER.info("[Aether][screenstest] finished");
             done = true;
       }
 
@@ -244,7 +244,7 @@ public final class ScreensTest {
 
    private static void shot(Minecraft mc, String name) {
       Screenshot.grab(mc.gameDirectory, "minee_" + name + ".png", mc.getMainRenderTarget(), 1, message -> {});
-      MineeClient.LOGGER.info("[Mykvador][screenstest] shot {}", name);
+      MineeClient.LOGGER.info("[Aether][screenstest] shot {}", name);
    }
 
    private static AbstractWidget find(Screen screen, String key) {

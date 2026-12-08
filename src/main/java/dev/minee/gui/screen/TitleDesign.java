@@ -224,7 +224,7 @@ public final class TitleDesign {
          float size = 21.0F;
          float textX = columnX + markW + 8.0F;
          float centerY = headerY + markH * 0.58F;
-         display.draw(g, "MYKVADOR", textX, centerY - display.ascent(size) + display.capHeight(size) / 2.0F, size, 1.4F, ColorUtil.fade(-1, fade));
+         display.draw(g, "Aether", textX, centerY - display.ascent(size) + display.capHeight(size) / 2.0F, size, 1.4F, ColorUtil.fade(-1, fade));
          float subY = headerY + markH + 7.0F;
          medium.draw(g, "Minecraft " + SharedConstants.getCurrentVersion().name(), columnX + 1, subY, 8.0F, ColorUtil.fade(-1191182337, fade));
          if (splash != null && !splash.isEmpty() && ScreensModule.titleSplash()) {
@@ -252,7 +252,7 @@ public final class TitleDesign {
             + SharedConstants.getCurrentVersion().name()
             + ("release".equalsIgnoreCase(mc.getVersionType()) ? "" : "/" + mc.getVersionType())
             + (Minecraft.checkModStatus().shouldReportAsModified() ? I18n.get("menu.modded", new Object[0]) : "")
-            + "  ·  Mykvador "
+            + "  ·  Aether "
             + MineeClient.version()
             + (BuildLinks.shortOfficial().isEmpty() ? "" : "  ·  " + BuildLinks.shortOfficial());
          if (!font.canDisplay(text)) {

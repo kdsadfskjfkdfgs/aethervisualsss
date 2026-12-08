@@ -9,7 +9,7 @@ public final class DemoScreen extends Screen {
    private final Screen parent;
 
    public DemoScreen(Screen parent) {
-      super(Component.literal("Mykvador"));
+      super(Component.literal("Aether"));
       this.parent = parent;
    }
 

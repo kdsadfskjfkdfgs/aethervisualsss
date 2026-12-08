@@ -44,7 +44,7 @@ public final class PersonalTest {
          if (now >= stepAt) {
             long next = run(mc, step);
             if (next >= 0L) {
-               MineeClient.LOGGER.info("[Mykvador][personaltest] step {} done", step);
+               MineeClient.LOGGER.info("[Aether][personaltest] step {} done", step);
                step++;
                stepAt = now + next;
             }
@@ -63,7 +63,7 @@ public final class PersonalTest {
                paintBackground(background);
                paintCharacter(character);
             } catch (IOException e) {
-               MineeClient.LOGGER.error("[Mykvador][personaltest] cannot write test pictures", e);
+               MineeClient.LOGGER.error("[Aether][personaltest] cannot write test pictures", e);
             }
 
             set("clickgui", "background", "IMAGE");
@@ -138,7 +138,7 @@ public final class PersonalTest {
             return 2600L;
          case 16:
             shot(mc, "character_menu");
-            MineeClient.LOGGER.info("[Mykvador][personaltest] finished");
+            MineeClient.LOGGER.info("[Aether][personaltest] finished");
             done = true;
       }
 
@@ -158,7 +158,7 @@ public final class PersonalTest {
 
    private static void shot(Minecraft mc, String name) {
       Screenshot.grab(mc.gameDirectory, "minee_" + name + ".png", mc.getMainRenderTarget(), 1, message -> {});
-      MineeClient.LOGGER.info("[Mykvador][personaltest] shot {}", name);
+      MineeClient.LOGGER.info("[Aether][personaltest] shot {}", name);
    }
 
    private static void paintBackground(Path file) throws IOException {

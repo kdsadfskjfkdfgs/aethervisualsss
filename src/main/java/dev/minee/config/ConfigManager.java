@@ -53,13 +53,13 @@ public final class ConfigManager {
          }
 
          save();
-         MineeClient.LOGGER.info("[Mykvador] config created with defaults");
+         MineeClient.LOGGER.info("[Aether] config created with defaults");
       } else {
          try {
             apply(read(MAIN));
-            MineeClient.LOGGER.info("[Mykvador] config loaded");
+            MineeClient.LOGGER.info("[Aether] config loaded");
          } catch (IOException | RuntimeException e) {
-            MineeClient.LOGGER.error("[Mykvador] config is broken, using defaults", e);
+            MineeClient.LOGGER.error("[Aether] config is broken, using defaults", e);
 
             try {
                Files.copy(MAIN, DIR.resolve("config.broken.json"), StandardCopyOption.REPLACE_EXISTING);
@@ -173,7 +173,7 @@ public final class ConfigManager {
             .sorted(String.CASE_INSENSITIVE_ORDER)
             .forEach(names::add);
       } catch (IOException e) {
-         MineeClient.LOGGER.error("[Mykvador] cannot list profiles", e);
+         MineeClient.LOGGER.error("[Aether] cannot list profiles", e);
       }
 
       return names;
@@ -195,7 +195,7 @@ public final class ConfigManager {
          save();
          return true;
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.error("[Mykvador] cannot load profile {}", name, e);
+         MineeClient.LOGGER.error("[Aether] cannot load profile {}", name, e);
          return false;
       }
    }
@@ -259,7 +259,7 @@ public final class ConfigManager {
          save();
          return true;
       } catch (IOException | RuntimeException e) {
-         MineeClient.LOGGER.warn("[Mykvador] config code rejected", e);
+         MineeClient.LOGGER.warn("[Aether] config code rejected", e);
          return false;
       }
    }
@@ -290,7 +290,7 @@ public final class ConfigManager {
             Files.move(temp, file, StandardCopyOption.REPLACE_EXISTING);
          }
       } catch (IOException e) {
-         MineeClient.LOGGER.error("[Mykvador] cannot save {}", file, e);
+         MineeClient.LOGGER.error("[Aether] cannot save {}", file, e);
       }
    }
 

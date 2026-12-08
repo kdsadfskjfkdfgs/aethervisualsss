@@ -112,7 +112,7 @@ public final class WaypointsModule extends CosmeticModule {
                      this.root = parsed.getAsJsonObject();
                   }
                } catch (IOException | RuntimeException e) {
-                  MineeClient.LOGGER.warn("[Mykvador] cannot read waypoints", e);
+                  MineeClient.LOGGER.warn("[Aether] cannot read waypoints", e);
                }
             }
          }
@@ -163,7 +163,7 @@ public final class WaypointsModule extends CosmeticModule {
             Files.createDirectories(FILE.getParent());
             Files.writeString(FILE, GSON.toJson(this.root), StandardCharsets.UTF_8);
          } catch (IOException e) {
-            MineeClient.LOGGER.warn("[Mykvador] cannot save waypoints", e);
+            MineeClient.LOGGER.warn("[Aether] cannot save waypoints", e);
          }
       }
    }

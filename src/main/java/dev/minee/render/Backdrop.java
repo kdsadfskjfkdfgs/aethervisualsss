@@ -81,7 +81,7 @@ public final class Backdrop {
          return true;
       } catch (RuntimeException e) {
          broken = true;
-         MineeClient.LOGGER.error("[Mykvador] backdrop disabled", e);
+         MineeClient.LOGGER.error("[Aether] backdrop disabled", e);
          return false;
       }
    }
