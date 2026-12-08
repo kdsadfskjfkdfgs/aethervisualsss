@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "minee",
+	"version": "${version}",
+	"name": "Mykvador",
+	"description": "Liquid Glass visual mod for Minecraft 1.21.11: glass menus and game screens, HUD editor, visuals and client-side cosmetics. No cheats. Жидкое стекло для Minecraft: меню, экраны, HUD, визуалы и косметика — без читов.",
+	"authors": [
+		"Mykvador"
+	],
+	"contact": {},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/minee/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.minee.MineeClient"
+		],
+		"modmenu": [
+			"dev.minee.compat.MineeModMenu"
+		]
+	},
+	"mixins": [
+		"minee.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
